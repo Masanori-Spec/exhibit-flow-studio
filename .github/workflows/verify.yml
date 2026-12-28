@@ -16,7 +16,7 @@ jobs:
           python-version: '3.12'
       - name: Verify external SHA-256 and each manifest member; reject synthetic tampering
         run: |
-          python verify_bundle.py ExhibitFlowStudio-v0.1.1.zip SHA256SUMS --self-test --extract "${RUNNER_TEMP}/exhibit-release"
+          python verify_bundle.py ExhibitFlowStudio-v1.0.0.zip SHA256SUMS --self-test --extract "${RUNNER_TEMP}/exhibit-release"
           cd "${RUNNER_TEMP}/exhibit-release/ExhibitFlowStudio"
           python tools/package.py --verify
       - name: Backend, independent oracle, HTTP and syntax
