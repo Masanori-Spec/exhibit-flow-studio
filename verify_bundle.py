@@ -10,7 +10,7 @@ import stat
 import tempfile
 import zipfile
 
-ZIP_NAME = "ExhibitFlowStudio-v0.1.0.zip"
+ZIP_NAME = "ExhibitFlowStudio-v0.1.1.zip"
 ROOT = "ExhibitFlowStudio/"
 MANIFEST = ROOT + "MANIFEST.sha256"
 SHA_LINE = re.compile(r"([0-9a-f]{64})  ([A-Za-z0-9._/-]+)")
